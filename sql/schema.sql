@@ -1,0 +1,7 @@
+-- Base de datos: appdb (RDS-KS, MySQL 8.4)
+CREATE TABLE IF NOT EXISTS visitas (
+  id      INT AUTO_INCREMENT PRIMARY KEY,
+  nombre  VARCHAR(100) NOT NULL,
+  mensaje VARCHAR(255) NOT NULL,
+  creado  TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
